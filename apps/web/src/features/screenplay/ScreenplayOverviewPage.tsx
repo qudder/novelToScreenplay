@@ -49,7 +49,7 @@ export function ScreenplayOverviewPage() {
   return (
     <section ref={ref} className="page">
       <PageHeader
-        eyebrow="Screenplay Overview"
+        eyebrow="剧本汇总"
         title="剧本总览"
         description="查看已保存的场景剧本，并导出生成的完整剧本。"
       />

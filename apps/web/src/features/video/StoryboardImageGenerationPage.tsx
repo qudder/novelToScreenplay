@@ -263,7 +263,7 @@ export function StoryboardImageGenerationPage() {
   return (
     <section ref={ref} className="page">
       <PageHeader
-        eyebrow="Storyboard Image"
+        eyebrow="分镜视觉"
         title="分镜生图"
         description="先根据场景分镜生成参考图片，再把分镜图片和剧本一起送入视频生成流程。"
       />

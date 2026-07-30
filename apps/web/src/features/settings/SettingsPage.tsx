@@ -71,7 +71,7 @@ export function SettingsPage() {
   return (
     <section ref={ref} className="page">
       <PageHeader
-        eyebrow="System Settings"
+        eyebrow="系统配置"
         title="系统设置"
         description="按固定四张卡片管理模型接入：指定厂商只填 API Key，其他服务商填写接口地址和 API Key。"
       />

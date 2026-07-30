@@ -45,7 +45,7 @@ from app.services.storyboard_prompt_service import (
     generate_storyboard_frame_prompt,
 )
 from app.services.settings_service import settings_service
-from app.services.workspace_service import workspace_service
+from app.application.container import workspace_service
 
 router = APIRouter()
 logger = get_logger("api.routes")
@@ -137,7 +137,7 @@ def list_documents() -> list[dict[str, Any]]:
 async def import_document(file: UploadFile = File(...)) -> ImportResult:
     logger.info("收到文档导入请求：文件名=%s，内容类型=%s", file.filename, file.content_type)
     try:
-        result = await workspace_service.import_document(file)
+        result = await workspace_service.import_document(file.filename or "untitled", await file.read())
         logger.info(
             "文档导入完成：文档ID=%s，文件名=%s，章节数=%s",
             result.document_id,

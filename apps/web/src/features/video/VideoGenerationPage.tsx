@@ -343,7 +343,7 @@ export function VideoGenerationPage() {
   return (
     <section ref={ref} className="page">
       <PageHeader
-        eyebrow="Video Generation"
+        eyebrow="视频制作"
         title="视频生成"
         description="基于剧本、参考图片、参考视频和音频素材创建 Seedance 视频生成任务。"
       />

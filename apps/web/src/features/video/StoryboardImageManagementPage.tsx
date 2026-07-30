@@ -36,7 +36,7 @@ export function StoryboardImageManagementPage() {
   return (
     <section ref={ref} className="page">
       <PageHeader
-        eyebrow="Storyboard Images"
+        eyebrow="分镜素材"
         title="分镜图片管理"
         description="管理由分镜生成的参考图片任务，并把分镜图片接入视频生成。"
       />
