@@ -228,7 +228,7 @@ export function RelationshipsPage() {
   return (
     <section ref={sectionRef} className="page">
       <PageHeader
-        eyebrow="Story Graph"
+        eyebrow="人物网络"
         title="人物关系图"
         description="基于 G6 展示角色网络，节点表示人物，边表示关系类型和强度。"
       />

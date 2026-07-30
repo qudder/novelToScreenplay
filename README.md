@@ -165,6 +165,7 @@ python -m compileall apps/api/app
 ## 关键文档
 
 - 架构规划：`docs/architecture-plan.md`
+- 架构调研与解耦重设计：`docs/architecture-research-and-redesign.md`
 - 剧本生成实现规划：`docs/screenplay-generation-implementation-plan.md`
 - 分层场景抽取规划：`docs/hierarchical-scene-extraction-plan.md`
 - 分镜与视频生成页面规划：`docs/seedance-video-generation-page-plan.md`

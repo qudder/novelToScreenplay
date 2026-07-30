@@ -50,7 +50,7 @@ export function CharacterImageManagementPage() {
 
   return (
     <section ref={ref} className="page">
-      <PageHeader eyebrow="Character Images" title="角色图片管理" description="按小说和角色管理生成或导入的角色图片，角色图片会随当前小说自动分离。" />
+      <PageHeader eyebrow="角色视觉" title="角色图片管理" description="按小说和角色管理生成或导入的角色图片，角色图片会随当前小说自动分离。" />
       <button className="floating-return-button" type="button" onClick={() => navigate("/characters")}>
         <ArrowLeft size={16} />
         返回角色管理

@@ -84,7 +84,7 @@ export function ScenesPage() {
   return (
     <section ref={ref} className="page">
       <PageHeader
-        eyebrow="Scene Board"
+        eyebrow="场景规划"
         title="场景拆分板"
         description="先按章节或连续章节形成总场景，再向下拆分子场景、事件、环境、时间和对话。点击卡片可打开原文比对。"
       />

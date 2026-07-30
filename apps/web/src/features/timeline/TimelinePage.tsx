@@ -49,7 +49,7 @@ export function TimelinePage() {
   return (
     <section ref={ref} className="page">
       <PageHeader
-        eyebrow="Narrative Timeline"
+        eyebrow="叙事脉络"
         title="章节/事件时间线"
         description="按章节展示事件、人物出场、地点、时间、冲突点和原文定位。点击章节或事件卡片可打开原文比对。"
       />

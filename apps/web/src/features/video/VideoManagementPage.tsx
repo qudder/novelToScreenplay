@@ -97,7 +97,7 @@ export function VideoManagementPage() {
   return (
     <section ref={ref} className="page">
       <PageHeader
-        eyebrow="Video Tasks"
+        eyebrow="视频任务"
         title="视频管理"
         description="管理从小说、章节和场景剧本生成的视频任务，点击标签可回到对应流程页面。"
       />
